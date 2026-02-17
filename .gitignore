@@ -1,0 +1,5 @@
+logs/
+_site/
+src/.jekyll-cache/
+test.bat/
+Gemfile.lock
